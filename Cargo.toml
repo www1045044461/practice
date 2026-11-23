@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2024"
 nightly = true
 
+[profile.release]
+debug = "full"
+strip = "none"
 
 [dependencies]
 chron = "0.1.6"
