@@ -7,7 +7,7 @@ pub use utils::greet; //对外 只暴露 greet 函数
 
 #[cfg(test)]
 mod tests {
-    use crate::utils::format_internal_id; 
+    use crate::moudles::utils::format_internal_id; 
 
     #[test]
     fn it_works() {

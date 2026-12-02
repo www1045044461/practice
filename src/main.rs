@@ -19,7 +19,9 @@ mod collects;
 mod type_convert;
 mod panic_result;
 mod moudles;
+mod comment_docs;
 
+/// 这是主函数
 fn main()
 {
     // variable::practice9();
