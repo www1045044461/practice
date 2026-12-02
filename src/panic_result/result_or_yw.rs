@@ -70,7 +70,6 @@ fn read_file1() -> Result<String, io::Error> {
 // 不要修改其它代码
 fn read_file2() -> Result<String, io::Error> {
     let mut s = String::new();
-
     // __; //原题
     File::open("hello.txt")?.read_to_string(&mut s)?;
     //分级使用?

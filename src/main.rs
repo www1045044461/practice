@@ -18,11 +18,14 @@ mod generics_traits;
 mod collects;
 mod type_convert;
 mod panic_result;
+mod moudles;
 
 fn main()
 {
     // variable::practice9();
     // numbers_practice::number_practice8();
+    //尝试调用 moudles 中的函数
+    // use moudles::format_internal_id; //错误:此函数只能在 moudles 内部访问
     numbers_practice::number_practice9_solution();
 }
 
